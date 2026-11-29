@@ -1,8 +1,8 @@
 {
   "Identity PROD": {
     "status": "WARN",
-    "last_alert_ts": 1795944421.9897687,
-    "since": "2026-11-29T09:27:01.989769+00:00"
+    "last_alert_ts": 1795975451.6747453,
+    "since": "2026-11-29T18:04:11.674746+00:00"
   },
   "Identity STAGE": {
     "status": "OK",
@@ -11,12 +11,12 @@
   },
   "Identity Panel PROD (ES)": {
     "status": "NOTICE",
-    "last_alert_ts": 1795944425.9407325,
-    "since": "2026-11-29T09:27:05.940733+00:00"
+    "last_alert_ts": 1795975455.851033,
+    "since": "2026-11-29T18:04:15.851033+00:00"
   },
   "Identity Panel TEST (ES)": {
     "status": "NOTICE",
-    "last_alert_ts": 1795944427.0771353,
-    "since": "2026-11-29T09:27:07.077135+00:00"
+    "last_alert_ts": 1795975457.0781574,
+    "since": "2026-11-29T18:04:17.078158+00:00"
   }
 }
