@@ -11,12 +11,12 @@
   },
   "Identity Panel PROD (ES)": {
     "status": "NOTICE",
-    "last_alert_ts": 1797061812.4136462,
-    "since": "2026-12-12T07:50:12.413647+00:00"
+    "last_alert_ts": 1797117873.2678719,
+    "since": "2026-12-12T23:24:33.267872+00:00"
   },
   "Identity Panel TEST (ES)": {
     "status": "NOTICE",
-    "last_alert_ts": 1797061813.8466852,
-    "since": "2026-12-12T07:50:13.846686+00:00"
+    "last_alert_ts": 1797117874.5959716,
+    "since": "2026-12-12T23:24:34.595972+00:00"
   }
 }
